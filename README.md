@@ -2,6 +2,27 @@
 
 💻 **Developer | Tech Enthusiast**
 
+🚀 I love exploring new technologies and building cool projects.
+
+---
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=rockseN77&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
+
+<p align="left">
+  <a href="https://www.instagram.com/rocksen_1997/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://github.com/rockseN77">
+    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 🧠 About Me
+
 - 🚀 I love exploring new technologies and building cool projects.
 - 💡 Passionate about programming, web development and innovation.
 - 🎨 Interested in creating modern and beautiful digital experiences.
@@ -50,23 +71,10 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![Instagram](https://img.shields.io/badge/Instagram-rocksen__1997-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rocksen_1997/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-rockseN77-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rockseN77)
-
-</div>
-
 ---
 
 <div align="center">
 
-**💜 Keep coding. Keep creating. Keep improving.**
+💜 **Keep coding. Keep creating. Keep improving.**
 
 </div>
