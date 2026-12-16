@@ -50,19 +50,6 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rockseN77&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rockseN77&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=rockseN77&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 ---
 
