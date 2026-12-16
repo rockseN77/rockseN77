@@ -1,4 +1,3 @@
-<!-- PROFILE HEADER -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090019,50:301078,100:0077ff&height=200&section=header&text=rockseN&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Tech%20Enthusiast&descSize=18&descAlignY=55" width="100%"/>
@@ -18,17 +17,7 @@
 
 ## 👨‍💻 About Me
 
-```yaml
-Name: rockseN
-Username: rockseN77
-Role: Developer & Tech Enthusiast
-Interests:
-  - Programming
-  - Software Development
-  - Technology
-  - Learning New Things
-Goal: Build amazing projects 🚀
-```
+
 
 - 🚀 Always exploring new technologies.
 - 💻 Interested in creating cool projects.
