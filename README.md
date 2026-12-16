@@ -1,40 +1,54 @@
-<div align="center">
+# 👋 Hey there, I'm rockseN
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090019,50:301078,100:0077ff&height=200&section=header&text=rockseN&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Tech%20Enthusiast&descSize=18&descAlignY=55" width="100%"/>
+💻 **Developer | Tech Enthusiast**
 
-<a href="https://github.com/rockseN77">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+rockseN+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Building+something+awesome+%F0%9F%9A%80" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/PROFILE-ROCKSEN-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=rockseN77&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
-
-</div>
+- 🚀 I love exploring new technologies and building cool projects.
+- 💡 Passionate about programming, web development and innovation.
+- 🎨 Interested in creating modern and beautiful digital experiences.
+- ⚡ Always learning, experimenting and improving.
 
 ---
 
-## 👨‍💻 About Me
+## 🛠️ Tech Stack
 
+### 💻 Languages
 
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-- 🚀 Always exploring new technologies.
-- 💻 Interested in creating cool projects.
-- 🧠 Learning and improving every day.
-- 🎯 Focused on becoming a better developer.
+### 🌐 Web Frameworks & Libraries
 
----
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
 
-## ⚡ Tech Stack
+### 🗄️ Databases
 
-<!-- Customize the icons to match your actual skills -->
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-<div align="center">
+### 🔧 Dev Tools
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,cpp,react,nodejs,nextjs,git,github,vscode,docker&perline=7" />
-
-</div>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Monday.com](https://img.shields.io/badge/Monday.com-6161FF?style=flat-square&logo=mondaydotcom&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ---
 
@@ -42,21 +56,11 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rockseN77&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=00BFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rockseN77&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rockseN77&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rockseN77&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=rockseN77&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=00BFFF&currStreakLabel=8B5CF6"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rockseN77&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=rockseN77&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -66,9 +70,9 @@
 
 <div align="center">
 
-<a href="https://github.com/rockseN77">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![Instagram](https://img.shields.io/badge/Instagram-rocksen__1997-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rocksen_1997/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-rockseN77-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rockseN77)
 
 </div>
 
@@ -76,10 +80,6 @@
 
 <div align="center">
 
-### 💜 Thanks for visiting my profile!
-
-**Keep coding. Keep creating. Keep improving.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077ff,50:301078,100:090019&height=100&section=footer" width="100%"/>
+**💜 Keep coding. Keep creating. Keep improving.**
 
 </div>
